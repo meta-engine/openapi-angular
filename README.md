@@ -1,5 +1,25 @@
 # MetaEngine OpenAPI Angular
 
+<!-- metaengine:distribution -->
+[Package guide](https://www.metaengine.eu/packages/openapi-angular) · [npm](https://www.npmjs.com/package/@metaengine/openapi-angular) · [NuGet engine](https://www.nuget.org/packages/MetaEngine.TypeScript.OpenApi.Angular)
+
+For maintainers whose OpenAPI contract changes, MetaEngine generates the client your repository commits and tells CI when that client no longer matches the contract.
+
+## Repair an Angular client after the contract changes
+
+Follow the [Angular Orders walkthrough](https://github.com/meta-engine/metaengine/blob/258bd6c9c8821185584c164211500151b458dd5f/examples/in-your-repository/orders/angular/README.md). Generate and commit the v1 client, then switch to Orders v2, which adds a required `region` query parameter. The check reports `changed "services/orders.service.ts"` without editing the checkout. Regenerate and run the TypeScript compiler. It reports `TS2554` until you update the handwritten caller to use `orders.getOrder(id, region)`. Run the check and the compiler again to verify the repair.
+
+## Pinned MetaEngine CLI
+
+For `openapi/angular` on linux-arm64, linux-x64, osx-arm64, osx-x64, win-x64, install the MetaEngine CLI into your project. Commit the npm lockfile with the generator configuration.
+
+```sh
+npm install --save-dev --save-exact @metaengine/cli@0.1.1
+```
+
+Use the repository-local `./node_modules/.bin/metaengine` command.
+<!-- /metaengine:distribution -->
+
 [![npm version](https://img.shields.io/npm/v/@metaengine/openapi-angular.svg)](https://www.npmjs.com/package/@metaengine/openapi-angular)
 [![npm downloads](https://img.shields.io/npm/dm/@metaengine/openapi-angular.svg)](https://www.npmjs.com/package/@metaengine/openapi-angular)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
