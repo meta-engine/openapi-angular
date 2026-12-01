@@ -128,6 +128,14 @@ Declare a `query` operation in an [OpenAPI 3.2 specification](https://spec.opena
 
 With `--date-transformation`, the generated client converts scalar date arrays and date fields inside nested arrays to `Date` objects. Null entries are preserved.
 
+## Corpus evidence for `@metaengine/openapi-angular@1.5.1`
+
+This artifact was built from engine `471b23322968b22d911faf0176c929a0ed8150a9`. The release corpus covers 110 planned specification and target pairs across 10 public specifications. The observed totals are 10 specifications, 99 generated, 33 compiled, and 11 verified at runtime. Exact published artifacts account for 3 specifications, 33 generated, 33 compiled, and 11 verified at runtime.
+
+For `openapi-typescript-angular`, the denominator is 10 planned specification and target pairs, including any absent, skipped or core-only observations. The observed totals are 10 specifications, 9 generated, 3 compiled, and 1 verified at runtime. This exact package version accounts for 3 specifications, 3 generated, 3 compiled, and 1 verified at runtime. The verified artifact digest and host are `sha256:a53bcef0814ca6c0fe7b9a15b14ad956346990dddb724e8e8f9854cc5582f478` (`osx-arm64`).
+
+[View the release evidence](https://www.metaengine.eu/evidence).
+
 ## CLI Options
 
 | Option | Description | Default |
